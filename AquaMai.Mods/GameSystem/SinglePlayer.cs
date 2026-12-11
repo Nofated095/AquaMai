@@ -5,7 +5,6 @@ using AquaMai.Core;
 using AquaMai.Core.Attributes;
 using AquaMai.Config.Attributes;
 using AquaMai.Core.Helpers;
-using AquaMai.Mods.Fancy.GamePlay;
 using AquaMai.Mods.Utils;
 using HarmonyLib;
 using MAI2.Util;
