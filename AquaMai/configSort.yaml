@@ -32,7 +32,6 @@
   - UX.JudgeAccuracyInfo
   - Utils.UnstableRate
   - Utils.DisplayTouchInGame
-  - Fancy.GamePlay.JudgeDisplay4B
   - UX.PracticeMode
 
 显示:
@@ -79,22 +78,8 @@
   - GameSystem.SongConstantSort
 
 美化:
-  - Fancy.GamePlay.HideHanabi
   - GameSystem.Assets.Fonts
-  - Fancy.CustomLogo
-  - Fancy.CustomPlaceName
-  - Fancy.CustomVersionString
-  - Fancy.CustomCreditsString
-  - Fancy.RandomBgm
-  - Fancy.CustomSkins
-  - Fancy.CustomButton
-  - Fancy.DemoMaster
-  - Fancy.GamePlay.AlignCircleSlideJudgeDisplay
-  - Fancy.GamePlay.SlideArrowAnimation
-  - Fancy.GamePlay.SlideFadeInTweak
-  - Fancy.GamePlay.SlideLayerReverse
   - UX.FestaControl
-  - Fancy.CustomIntroCinematic
 
 调试工具:
   - Utils.AntiLag
@@ -103,27 +88,11 @@
   - Utils.LogNetworkRequests
 
 高级设置:
-  - Fancy.HideMask
   - Tweaks.TimeSaving.CheckSkip
   - Utils.InstantQuit
   - GameSystem.StartupDirectToGame
-  - Fancy.Triggers
 
 过新过热（实验性）:
-  - Fancy.SetFade
-  - Fancy.CustomTrackStartDiff
-  - Fancy.GamePlay.BreakSlideJudgeBlink
-  - Fancy.GamePlay.CustomNoteTypes
-  - Fancy.GamePlay.DisableTrackStartTabs
-  - Fancy.GamePlay.FanJudgeFlip
-  - Fancy.GamePlay.RealisticRandomJudge
-  - Fancy.GamePlay.TrackStartProcessTweak
-  - Fancy.GamePlay.FixJudgeTouchHoldInNormalArea
-  - Fancy.GamePlay.ReviveFinaleVSlide
-  - Fancy.GamePlay.TapInHoldFix
-  - Fancy.TrackCamouflage
-  - Fancy.ResourcesOverride
-  - Fancy.SkipGameResultAnimation
 
 不建议关闭:
   - UX.ImmediateSave
@@ -138,10 +107,8 @@
   - UX.FixTrackNumDisplay
   - UX.Hide1879
   - UX.GrantFinalGateKey
-  - Fancy.GamePlay.ExtendNotesPool
   - Tweaks.TimeSaving.SkipStartupWarning
   - Tweaks.TimeSaving.SkipStartupDelays
-  - Fancy.IgnoreCommercialTimeout
   - Utils.ShowNetErrorDetail
   - Tweaks.IgnoreAimeServerError
   - UX.NoAmDaemonAlert
@@ -151,37 +118,16 @@
 
 社区功能:
   - GameSystem.VolumeSync
-  - Fancy.CustomIntroCinematic
-  - Fancy.CustomSkins
-  - Fancy.CustomButton
-  - Fancy.GamePlay.AlignCircleSlideJudgeDisplay
-  - Fancy.GamePlay.SlideArrowAnimation
-  - Fancy.GamePlay.SlideFadeInTweak
-  - Fancy.GamePlay.SlideLayerReverse
   - UX.JudgeAccuracyInfo
-  - Fancy.GamePlay.JudgeDisplay4B
   - UX.FixTrackNumDisplay
   - GameSystem.SoundRouting
   - GameSystem.HeadphoneVolumeMultiply
   - GameSystem.ExteraMouseInput
   - UX.HardwareAlert
-  - Fancy.SetFade
-  - Fancy.CustomTrackStartDiff
-  - Fancy.GamePlay.BreakSlideJudgeBlink
-  - Fancy.GamePlay.CustomNoteTypes
-  - Fancy.GamePlay.DisableTrackStartTabs
-  - Fancy.GamePlay.FanJudgeFlip
-  - Fancy.GamePlay.RealisticRandomJudge
-  - Fancy.GamePlay.TrackStartProcessTweak
-  - Fancy.GamePlay.FixJudgeTouchHoldInNormalArea
-  - Fancy.GamePlay.ReviveFinaleVSlide
   - UX.DontRuinMyAccount
   - UX.CustomFnToKeyboard
   - UX.Hide1879
   - UX.GrantFinalGateKey
-  - Fancy.GamePlay.TapInHoldFix
   - Tweaks.TimeSaving.CheckSkip
-  - Fancy.TrackCamouflage
-  - Fancy.ResourcesOverride
   - GameSystem.OldCabLightBoardSupport
   - GameSystem.VirtualCoin

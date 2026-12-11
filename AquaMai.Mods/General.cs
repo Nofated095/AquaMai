@@ -38,7 +38,5 @@ public enum SectionNameOrder
     Tweaks,
     Tweaks_TimeSaving,
     UX,
-    Utils,
-    Fancy,
-    Enhancement,
+    Utils
 }
